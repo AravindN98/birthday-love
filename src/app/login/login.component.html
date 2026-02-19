@@ -1,0 +1,18 @@
+<div class="login-container">
+  <div class="card">
+    <h2>🔐 Secret Entry</h2>
+
+    <input
+      type="password"
+      [(ngModel)]="password"
+      placeholder="Enter secret code"
+      (keyup.enter)="unlock()"
+    />
+
+    <button (click)="unlock()">Unlock ❤️</button>
+
+    <p class="error" *ngIf="wrong">Wrong secret 😢</p>
+
+    <p class="hint">Hint: Your special day 💕</p>
+  </div>
+</div>
